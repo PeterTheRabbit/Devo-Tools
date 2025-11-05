@@ -236,4 +236,5 @@ try {
     $reader = New-Object System.IO.StreamReader($stream)
     $responseText = $reader.ReadToEnd()
     Write-Warning "$lookupName upload failed: $responseText"
+
 }
